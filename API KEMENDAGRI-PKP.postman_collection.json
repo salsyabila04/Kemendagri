@@ -1,0 +1,620 @@
+{
+  "info": {
+    "_postman_id": "faee69ed-9268-4736-9cbb-bb684eeabb69",
+    "name": "API KEMENDAGRI-PKP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "17780713",
+    "_collection_link": "https://go.postman.co/collection/17780713-faee69ed-9268-4736-9cbb-bb684eeabb69?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Rumah Susun",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/rumahsusun?token=dec27c7e67a9eb5800ac6ac5fd4ce092&client=kemendagri&tipe=PB&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "rumahsusun"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "dec27c7e67a9eb5800ac6ac5fd4ce092"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tipe",
+              "value": "PB"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GWM BI",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/gwmbi?token=0e035a6d02f6c021bc9372cf40256972&client=kemendagri&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "gwmbi"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "0e035a6d02f6c021bc9372cf40256972"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mikro",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/mikro?token=cba4ec03193e75e63aaa0d18281323a7&client=kemendagri&tahun=2026",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "mikro"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "cba4ec03193e75e63aaa0d18281323a7"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CSR",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/csr_detail?token=0e035a6d02f6c021bc9372cf40256972&client=kemendagri&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "csr_detail"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "0e035a6d02f6c021bc9372cf40256972"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Swadaya",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/swadaya?token=8a277545c9d7f6a85a626f1a962c57b7&client=kemendagri&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "swadaya"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "8a277545c9d7f6a85a626f1a962c57b7"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "FLPP",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/flpp_detail?token=cba4ec03193e75e63aaa0d18281323a7&client=kemendagri&limit=100",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "flpp_detail"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "cba4ec03193e75e63aaa0d18281323a7"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "limit",
+              "value": "100"
+            },
+            {
+              "key": "tahun",
+              "value": "2026",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Rumah Khusus",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/rumahkhusus?token=0e035a6d02f6c021bc9372cf40256972&client=kemendagri&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "rumahkhusus"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "0e035a6d02f6c021bc9372cf40256972"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "KPP",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/kpp?token=013aae3980b229a342cb3ee201f22850&client=kemendagri&tahun=2026",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "kpp"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "013aae3980b229a342cb3ee201f22850"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BSPS 2026",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/bsps_sp2d?token=303441047f9865f212b67048a575e36f&client=kemendagri",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "bsps_sp2d"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "303441047f9865f212b67048a575e36f"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "backlog",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/backlog_perumahan?client=kemendagri&token=e201f665767a1f2e60e450eecfb04ed9",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "backlog_perumahan"
+          ],
+          "query": [
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "token",
+              "value": "e201f665767a1f2e60e450eecfb04ed9"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ppndtp",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/ppndtp?token=13a864264a7f9f29f88cbf1da30ba948&client=kemendagri",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "ppndtp"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "13a864264a7f9f29f88cbf1da30ba948"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BSPS 2025",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/bsps2025?token=f0a0284f6b28a0d46a3f8b372399aa0e&client=kemendagri",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "bsps2025"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "f0a0284f6b28a0d46a3f8b372399aa0e"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PBG",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/datapbg?client=kemendagri&token=dec27c7e67a9eb5800ac6ac5fd4ce092",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "datapbg"
+          ],
+          "query": [
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "token",
+              "value": "dec27c7e67a9eb5800ac6ac5fd4ce092"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sanitasi",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "PSU",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/datapsu?token=dd685b7976002006cf3521d0fc60fd6b&client=kemendagri&tahun=2026",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "datapsu"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "dd685b7976002006cf3521d0fc60fd6b"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API Dashboard",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/data_dashboard?token=dd685b7976002006cf3521d0fc60fd6b&client=kemendagri&tahun=2025",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "data_dashboard"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "dd685b7976002006cf3521d0fc60fd6b"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2025"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API DASHBOPARD PROV",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/data_per_provinsi?token=303441047f9865f212b67048a575e36f&client=kemendagri&tahun=2026",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "data_per_provinsi"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "303441047f9865f212b67048a575e36f"
+            },
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "tahun",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API DASHBOARD KAB",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://my.pkp.go.id/api/data_per_kabkota?client=kemendagri&token=fd41fc34fae3e9dfb30ed7098fb39e70&tahun=2026",
+          "protocol": "https",
+          "host": [
+            "my",
+            "pkp",
+            "go",
+            "id"
+          ],
+          "path": [
+            "api",
+            "data_per_kabkota"
+          ],
+          "query": [
+            {
+              "key": "client",
+              "value": "kemendagri"
+            },
+            {
+              "key": "token",
+              "value": "fd41fc34fae3e9dfb30ed7098fb39e70"
+            },
+            {
+              "key": "tahun",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
